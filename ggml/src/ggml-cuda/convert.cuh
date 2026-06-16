@@ -14,7 +14,7 @@ to_fp16_cuda_t ggml_get_to_fp16_cuda(ggml_type type);
 
 to_bf16_cuda_t ggml_get_to_bf16_cuda(ggml_type type);
 
-to_fp32_cuda_t ggml_get_to_fp32_cuda(ggml_type type);
+GGML_API to_fp32_cuda_t ggml_get_to_fp32_cuda(ggml_type type);
 
 // TODO more general support for non-contiguous inputs
 
